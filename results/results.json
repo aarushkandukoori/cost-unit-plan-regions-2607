@@ -1,0 +1,14 @@
+{
+  "n_plans": 80,
+  "n_candidates": 9,
+  "min_region_frac": 0.0040609448709446605,
+  "median_region_frac": 0.024605505869387034,
+  "fastest_region_frac": 0.13769229003519168,
+  "fastest_is_candidate": 1,
+  "speedup_vs_default": 1.0,
+  "n95_fastest": 21,
+  "exp_found_n100": 7.078,
+  "emp_found_n100": 6.833,
+  "exp_found_n1000": 8.982,
+  "emp_found_n1000": 9.0
+}
